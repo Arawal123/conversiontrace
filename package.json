@@ -1,0 +1,32 @@
+{
+  "name": "conversiontrace",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "check": "tsc --noEmit && eslint src",
+    "test": "tsx --test src/core.test.ts",
+    "lab": "tsx src/cli.ts",
+    "bench": "tsx src/cli.ts --bench",
+    "e2e": "playwright test",
+    "preview": "node preview.mjs"
+  },
+  "dependencies": {
+    "@electric-sql/pglite": "0.6.3",
+    "lucide-react": "1.92.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "@fontsource-variable/inter": "5.3.2"
+  },
+  "devDependencies": {
+    "typescript": "5.9.3",
+    "tsx": "4.23.16",
+    "esbuild": "0.28.2",
+    "@playwright/test": "1.66.0",
+    "@types/node": "24.19.5",
+    "eslint": "9.39.5",
+    "typescript-eslint": "8.76.0",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0"
+  }
+}
